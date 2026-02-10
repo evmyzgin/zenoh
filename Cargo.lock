@@ -6118,6 +6118,7 @@ dependencies = [
  "rustls-pemfile",
  "rustls-webpki",
  "secrecy",
+ "socket2 0.5.10",
  "time 0.3.41",
  "tokio",
  "tokio-util",
